@@ -1,5 +1,7 @@
 # honest-imgw-mcp
 
+<!-- mcp-name: io.github.bartosz-kuc/honest-imgw-mcp -->
+
 Local MCP server for **IMGW-PIB** (Polish Institute of Meteorology and Water Management) public data feed — current weather, hydrological readings, and active meteorological warnings across Poland.
 
 Part of the [honest-mcp family](https://github.com/bartosz-kuc?tab=repositories) of small, auditable, local-first MCP servers.
@@ -57,6 +59,29 @@ Claude Desktop `claude_desktop_config.json`:
   }
 }
 ```
+
+### Alternative: install from PyPI (`uvx`)
+
+The server is also published on PyPI as `honest-imgw-mcp`, so you can skip the clone and the venv. With [uv](https://docs.astral.sh/uv/) installed:
+
+```bash
+claude mcp add imgw -- uvx honest-imgw-mcp
+```
+
+Claude Desktop `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "imgw": {
+      "command": "uvx",
+      "args": ["honest-imgw-mcp"]
+    }
+  }
+}
+```
+
+`pip install honest-imgw-mcp` works too; it installs the `honest-imgw-mcp` command.
 
 ## Example usage
 
