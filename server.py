@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """imgw-mcp — MCP server for IMGW (Polish Meteorological Institute) public API.
 
 Wraps https://danepubliczne.imgw.pl/api/data/ — the public data feed for
